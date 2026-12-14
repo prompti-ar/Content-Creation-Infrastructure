@@ -48,11 +48,9 @@ Content-Creation-Infrastructure/
 الفكرة المحورية: **كل مرحلة بتخرج ملف على الديسك** (`.txt` / `.wav` / `.srt` / `.png` / `.mp4`)، والمرحلة اللي بعدها بتقرأه. يعني مفيش مرحلة مربوطة بأداة معيّنة، وتقدر تبدّل أي أداة بأي أداة تانية في نفس المرحلة من غير ما تكسر الخط.
 
 ```
-topic.txt ──(LLM)──> script.md ──(TTS)──> voice.wav ──(Whisper)──> captions.srt
-                                        │
-                              (Images) ─┴─> scene_01.png ...
-                                        │
-                              (FFmpeg/MoviePy) ──> final.mp4
+topic.txt --(LLM)--> script.md --(TTS)--> voice.wav --(Whisper)--> captions.srt
+script.md --(image prompts)--> scene_01.png, scene_02.png, ...
+voice.wav + images + captions.srt --(FFmpeg/MoviePy)--> final.mp4
 ```
 
 ---
